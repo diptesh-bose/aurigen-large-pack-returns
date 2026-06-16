@@ -24,7 +24,14 @@ npm run dev
 
 ## Deployment
 
-Pushes to `main` auto-deploy to GitHub Pages via `.github/workflows/deploy.yml`.
+Published to GitHub Pages from the `gh-pages` branch:
+
+```bash
+npm run deploy
+```
+
+This builds with the Pages base path (`GITHUB_PAGES=true`) and pushes `dist/` to `gh-pages`.
+Live site: https://diptesh-bose.github.io/aurigen-large-pack-returns/
 
 ## Stack
 
