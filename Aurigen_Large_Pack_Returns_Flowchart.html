@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Aurigen Large Pack Returns — Process Flowchart</title>
+<style>
+  body { margin: 0; padding: 40px; background: #fff; display: flex; justify-content: center; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
+  svg { max-width: 900px; width: 100%; height: auto; }
+  @media print { body { padding: 10px; } }
+</style>
+</head>
+<body>
+<svg viewBox="0 0 900 1320" xmlns="http://www.w3.org/2000/svg" role="img" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;">
+  <title>Aurigen Large Pack Returns Process Flow</title>
+  <desc>End-to-end flowchart from Return Trigger through Contamination Report regulatory gate, pickup, delivery and factory inspection to case closure.</desc>
+
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6" fill="#94a3b8" />
+    </marker>
+    <marker id="arrow-red" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6" fill="#dc2626" />
+    </marker>
+    <marker id="arrow-green" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6" fill="#16a34a" />
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="450" y="36" text-anchor="middle" fill="#1e293b" font-size="18" font-weight="700">Aurigen Large Pack Returns Process</text>
+  <text x="450" y="56" text-anchor="middle" fill="#94a3b8" font-size="12">Return Trigger → Pickup → Delivery → Factory</text>
+
+  <!-- SWIM LANE BACKGROUNDS -->
+  <rect x="20" y="70" width="860" height="160" rx="8" fill="#f1f5f9" opacity="0.5" />
+  <text x="38" y="90" fill="#64748b" font-size="10" font-weight="600" letter-spacing="0.5">SERVICE TEAM / FSE</text>
+
+  <rect x="20" y="240" width="860" height="440" rx="8" fill="#fef2f2" opacity="0.4" />
+  <text x="38" y="260" fill="#b91c1c" font-size="10" font-weight="600" letter-spacing="0.5">CUSTOMER &amp; CUSTOMER CARE</text>
+
+  <rect x="20" y="690" width="860" height="240" rx="8" fill="#f0fdfa" opacity="0.5" />
+  <text x="38" y="710" fill="#0f766e" font-size="10" font-weight="600" letter-spacing="0.5">FREIGHT CARRIER</text>
+
+  <rect x="20" y="940" width="860" height="310" rx="8" fill="#fffbeb" opacity="0.4" />
+  <text x="38" y="960" fill="#92400e" font-size="10" font-weight="600" letter-spacing="0.5">FACTORY / REPAIR CENTRE</text>
+
+  <rect x="20" y="1260" width="860" height="50" rx="8" fill="#f1f5f9" opacity="0.5" />
+
+  <!-- STEP 1: RETURN TRIGGER -->
+  <rect x="310" y="100" width="280" height="54" rx="10" fill="#3b82f6" />
+  <text x="450" y="122" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">1. Return Trigger</text>
+  <text x="450" y="140" text-anchor="middle" fill="#dbeafe" font-size="11">FSE raises RMA · FieldServ + ERP sync</text>
+
+  <rect x="640" y="104" width="120" height="22" rx="4" fill="#1e40af" />
+  <text x="700" y="119" text-anchor="middle" fill="#dbeafe" font-size="10" font-weight="600">FieldServ Case</text>
+  <rect x="640" y="130" width="120" height="22" rx="4" fill="#1e40af" />
+  <text x="700" y="145" text-anchor="middle" fill="#dbeafe" font-size="10" font-weight="600">ERP Return Order</text>
+
+  <line x1="450" y1="154" x2="450" y2="270" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- STEP 2: CONTAMINATION REPORT — REGULATORY GATE -->
+  <rect x="270" y="275" width="360" height="70" rx="10" fill="#dc2626" />
+  <rect x="270" y="275" width="360" height="70" rx="10" fill="none" stroke="#991b1b" stroke-width="2" stroke-dasharray="6,3" />
+  <text x="450" y="300" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">2. Contamination Report 🧪</text>
+  <text x="450" y="318" text-anchor="middle" fill="#fecaca" font-size="11">REGULATORY GATE — Mandated</text>
+  <text x="450" y="335" text-anchor="middle" fill="#fca5a5" font-size="10">Customer signs · Hazards declared · Decon certified</text>
+
+  <rect x="640" y="288" width="100" height="20" rx="4" fill="#991b1b" />
+  <text x="690" y="302" text-anchor="middle" fill="#fecaca" font-size="9" font-weight="700">NON-WAIVABLE</text>
+
+  <line x1="450" y1="345" x2="450" y2="390" stroke="#dc2626" stroke-width="2" marker-end="url(#arrow-red)" />
+
+  <!-- DECISION: PE REVIEW -->
+  <polygon points="450,390 530,430 450,470 370,430" fill="#fff" stroke="#dc2626" stroke-width="2" />
+  <text x="450" y="427" text-anchor="middle" fill="#dc2626" font-size="11" font-weight="700">PE Review</text>
+  <text x="450" y="441" text-anchor="middle" fill="#dc2626" font-size="9">Approve?</text>
+
+  <!-- Rejected branch -->
+  <line x1="370" y1="430" x2="200" y2="430" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,3" />
+  <line x1="200" y1="430" x2="200" y2="310" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,3" />
+  <line x1="200" y1="310" x2="268" y2="310" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrow-red)" />
+  <text x="190" y="370" fill="#dc2626" font-size="10" font-weight="600" text-anchor="end">Rejected →</text>
+  <text x="190" y="383" fill="#dc2626" font-size="9" text-anchor="end">Resubmit</text>
+
+  <!-- Approved branch -->
+  <line x1="450" y1="470" x2="450" y2="510" stroke="#16a34a" stroke-width="2" marker-end="url(#arrow-green)" />
+  <text x="465" y="495" fill="#16a34a" font-size="10" font-weight="600">Approved ✓</text>
+
+  <!-- STEP 3: CC REVIEW -->
+  <rect x="310" y="515" width="280" height="50" rx="10" fill="#7c3aed" />
+  <text x="450" y="537" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">3. Customer Care Review</text>
+  <text x="450" y="553" text-anchor="middle" fill="#ddd6fe" font-size="11">Warranty validation · Route to factory</text>
+
+  <line x1="450" y1="565" x2="450" y2="610" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- STEP 4: FREIGHT BOOKING -->
+  <rect x="310" y="615" width="280" height="50" rx="10" fill="#0891b2" />
+  <text x="450" y="637" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">4. Freight Booking</text>
+  <text x="450" y="653" text-anchor="middle" fill="#cffafe" font-size="11">Large Pack carrier booked · Liftgate / crate</text>
+
+  <rect x="640" y="622" width="140" height="36" rx="6" fill="#fef2f2" stroke="#fca5a5" stroke-width="1" />
+  <text x="710" y="637" text-anchor="middle" fill="#b91c1c" font-size="9" font-weight="600">Only unlocks after</text>
+  <text x="710" y="650" text-anchor="middle" fill="#b91c1c" font-size="9" font-weight="600">Contamination Report ✓</text>
+
+  <rect x="100" y="624" width="160" height="36" rx="6" fill="#f0fdf4" stroke="#86efac" stroke-width="1" />
+  <text x="180" y="639" text-anchor="middle" fill="#166534" font-size="9" font-weight="600">🧪 Contamination cert</text>
+  <text x="180" y="652" text-anchor="middle" fill="#166534" font-size="9">affixed to crate</text>
+
+  <line x1="450" y1="665" x2="450" y2="730" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- STEP 5: PICKUP -->
+  <rect x="310" y="735" width="280" height="50" rx="10" fill="#0d9488" />
+  <text x="450" y="757" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">5. Pickup 🚛</text>
+  <text x="450" y="773" text-anchor="middle" fill="#ccfbf1" font-size="11">Crate collected from customer site</text>
+
+  <line x1="450" y1="785" x2="450" y2="840" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- STEP 6: IN TRANSIT -->
+  <rect x="310" y="845" width="280" height="50" rx="10" fill="#4f46e5" />
+  <text x="450" y="867" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">6. In Transit ✈️</text>
+  <text x="450" y="883" text-anchor="middle" fill="#e0e7ff" font-size="11">Freight moving to factory</text>
+
+  <line x1="450" y1="895" x2="450" y2="970" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- STEP 7: FACTORY DELIVERY -->
+  <rect x="310" y="975" width="280" height="50" rx="10" fill="#d97706" />
+  <text x="450" y="997" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">7. Factory Delivery 🏭</text>
+  <text x="450" y="1013" text-anchor="middle" fill="#fef3c7" font-size="11">Goods-In · Cert checked against RMA</text>
+
+  <line x1="450" y1="1025" x2="450" y2="1070" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- STEP 8: INSPECTION -->
+  <rect x="310" y="1075" width="280" height="50" rx="10" fill="#b45309" />
+  <text x="450" y="1097" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">8. Inspection 🔧</text>
+  <text x="450" y="1113" text-anchor="middle" fill="#fef3c7" font-size="11">Diagnosis · Repair · Test</text>
+
+  <rect x="640" y="990" width="160" height="80" rx="6" fill="#fffbeb" stroke="#fcd34d" stroke-width="1" />
+  <text x="720" y="1007" text-anchor="middle" fill="#92400e" font-size="9" font-weight="700">Factory Sites</text>
+  <text x="720" y="1022" text-anchor="middle" fill="#92400e" font-size="9">Granby, CT (USA)</text>
+  <text x="720" y="1035" text-anchor="middle" fill="#92400e" font-size="9">Westfield (UK)</text>
+  <text x="720" y="1048" text-anchor="middle" fill="#92400e" font-size="9">Nordhaven (Finland)</text>
+  <text x="720" y="1061" text-anchor="middle" fill="#92400e" font-size="9">Singapore (APAC)</text>
+
+  <line x1="450" y1="1125" x2="450" y2="1170" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- STEP 9: COMPLETED -->
+  <rect x="310" y="1175" width="280" height="54" rx="10" fill="#16a34a" />
+  <text x="450" y="1197" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">9. Completed ✅</text>
+  <text x="450" y="1215" text-anchor="middle" fill="#dcfce7" font-size="11">Case closed · ERP credit memo · Return shipped</text>
+
+  <rect x="640" y="1182" width="120" height="22" rx="4" fill="#14532d" />
+  <text x="700" y="1197" text-anchor="middle" fill="#dcfce7" font-size="10" font-weight="600">ERP Credit Memo</text>
+
+  <!-- LEGEND -->
+  <rect x="60" y="1270" width="12" height="12" rx="2" fill="#3b82f6" />
+  <text x="80" y="1281" fill="#475569" font-size="10">Service Team</text>
+
+  <rect x="200" y="1270" width="12" height="12" rx="2" fill="#dc2626" />
+  <text x="220" y="1281" fill="#475569" font-size="10">Regulatory Gate</text>
+
+  <rect x="360" y="1270" width="12" height="12" rx="2" fill="#7c3aed" />
+  <text x="380" y="1281" fill="#475569" font-size="10">Customer Care</text>
+
+  <rect x="510" y="1270" width="12" height="12" rx="2" fill="#0d9488" />
+  <text x="530" y="1281" fill="#475569" font-size="10">Carrier (Freight)</text>
+
+  <rect x="660" y="1270" width="12" height="12" rx="2" fill="#d97706" />
+  <text x="680" y="1281" fill="#475569" font-size="10">Factory</text>
+
+  <rect x="770" y="1270" width="12" height="12" rx="2" fill="#16a34a" />
+  <text x="790" y="1281" fill="#475569" font-size="10">Closed</text>
+</svg>
+</body>
+</html>

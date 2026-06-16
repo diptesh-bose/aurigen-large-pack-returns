@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create *)",
+      "Bash(npx create-vite@latest . --template react-ts)",
+      "Bash(npm install *)",
+      "Bash(mkdir -p \"E:\\\\claude code\\\\returns_workflow\\\\.claude\")",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(ls \"E:\\\\claude code\")",
+      "PowerShell(head -30)",
+      "Bash(npm run *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5173)",
+      "Bash(git config *)",
+      "Bash(gh auth *)",
+      "Bash(where gh *)",
+      "Bash(powershell -command \"Get-Command gh -ErrorAction SilentlyContinue\")",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "Bash(git remote *)",
+      "Bash(git push *)",
+      "Bash(winget install *)",
+      "Bash(git commit *)",
+      "mcp__visualize__show_widget",
+      "PowerShell(npx tsc -b 2>&1 | Select-Object -First 20; Write-Output \"EXIT:$LASTEXITCODE\")",
+      "PowerShell(npm run build)"
+    ]
+  }
+}
